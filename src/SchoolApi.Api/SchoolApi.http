@@ -1,0 +1,30 @@
+@SchoolApi_HostAddress = http://localhost:5110
+
+GET {{SchoolApi_HostAddress}}/api/students
+Accept: application/json
+
+###
+
+POST {{SchoolApi_HostAddress}}/api/students
+Content-Type: application/json
+
+{
+  "firstName": "Laura",
+  "lastName": "Gomez",
+  "enrollmentDate": "2026-06-04T00:00:00"
+}
+
+###
+
+GET {{SchoolApi_HostAddress}}/api/departments
+Accept: application/json
+
+###
+
+GET {{SchoolApi_HostAddress}}/api/courses
+Accept: application/json
+
+###
+
+GET {{SchoolApi_HostAddress}}/api/student-grades
+Accept: application/json
